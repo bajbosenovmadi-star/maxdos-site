@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head><style>
+@font-face {
+  font-family: "Optimistic";
+  font-style: normal;
+  font-weight: 400 600;
+  font-display: swap;
+  src: url("/fonts/OptimisticAI_VF_Optimized.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Optimistic Mono";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/fonts/OptimisticMono_W_TextRegular.woff2") format("woff2");
+}
+:where(html) {
+  font-family: "Optimistic", system-ui, sans-serif;
+}
+:where(code, pre, kbd, samp) {
+  font-family: "Optimistic Mono", ui-monospace, monospace;
+}
+</style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MAXDOS — Самые вкусные донеры в Астане | Бейбітшілік 47</title>
+    <meta name="description" content="MAXDOS fastfood Астана. Донер куриный 990₸, бургеры, пицца, суши, крылышки. Бейбітшілік 47. Ежедневно 10:00-00:00. -20% за отметку в Instagram @maxdos_fastfood">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Montserrat:wght@800;900&display=swap" rel="stylesheet">
+    <style>
+        * { -webkit-tap-highlight-color: transparent; }
+        body { font-family: 'Manrope', sans-serif; background: #070707; }
+        h1,h2,.font-display { font-family: 'Montserrat', sans-serif; font-weight: 900; letter-spacing: -0.02em; }
+        .neon {
+            color: #fff;
+            text-shadow: 
+                0 0 5px #fff,
+                0 0 15px #FF6B00,
+                0 0 30px #FF6B00,
+                0 0 60px #FF6B00,
+                0 0 90px #ff8a00;
+            animation: flicker 2.5s infinite alternate;
+        }
+        @keyframes flicker {
+            0%,18%,22%,25%,53%,57%,100% { text-shadow: 0 0 5px #fff,0 0 15px #FF6B00,0 0 30px #FF6B00,0 0 60px #FF6B00,0 0 90px #ff8a00; opacity:1; }
+            20%,24%,55% { text-shadow: none; opacity:0.85; }
+        }
+        .glass { backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); }
+        .hide-scrollbar::-webkit-scrollbar { display: none; }
+        .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+        .reveal { opacity: 0; transform: translateY(24px); transition: all 0.7s cubic-bezier(.2,.8,.2,1); }
+        .reveal.in { opacity: 1; transform: translateY(0); }
+        .menu-card:hover img { transform: scale(1.07); }
+        .price-badge { background: linear-gradient(135deg, #FFD400 0%, #FF6B00 100%); }
+    </style>
+</head>
+<body class="text-white selection:bg-[#FF6B00] selection:text-black">
+    <!-- Sticky Header -->
+    <header class="sticky top-0 z-50 border-b border-white/10 bg-black/70 glass">
+        <div class="max-w-7xl mx-auto px-4 h-[68px] flex items-center justify-between">
+            <a href="#" class="flex items-center gap-2">
+                <div class="w-9 h-9 rounded-xl bg-[#FF6B00] flex items-center justify-center font-display text-black text-lg leading-none">M</div>
+                <span class="font-display text-xl tracking-wider">MAXDOS</span>
+                <span class="text-[10px] px-1.5 py-0.5 rounded bg-white/10 ml-1">АСТАНА</span>
+            </a>
+            <nav class="hidden md:flex items-center gap-7 text-sm font-semibold">
+                <a href="#about" class="hover:text-[#FFD400] transition">О нас</a>
+                <a href="#menu" class="hover:text-[#FFD400] transition">Меню</a>
+                <a href="#promo" class="hover:text-[#FFD400] transition">Акции</a>
+                <a href="#contacts" class="hover:text-[#FFD400] transition">Контакты</a>
+            </nav>
+            <div class="flex items-center gap-2">
+                <a href="https://wa.me/77752511515?text=Сәлем%20MAXDOS!%20Хочу%20заказать" target="_blank" class="hidden sm:inline-flex items-center gap-2 bg-[#FF6B00] hover:bg-[#ff7e1f] text-black font-bold px-4 h-10 rounded-full transition text-sm">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M20.5 3.5A10 10 0 0 3.4 17l-1.4 5 5.1-1.3A10 10 0 1 0 20.5 3.5ZM12 20a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20Zm4.5-5.9c-.2-.1-1.3-.6-1.5-.7s-.3-.1-.5.1-.6.7-.7.8-.3.1-.5 0a6.5 6.5 0 0 1-1.9-1.2 7 7 0 0 1-1.3-1.6c-.1-.2 0-.4.1-.5l.3-.3.2-.4v-.3a.7.7 0 0 0-.3-.6c-.1-.1-.5-.5-.7-.7s-.3-.2-.5-.2h-.4a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.1 5 5 0 0 0 1 2.7 11 11 0 0 0 4.3 3.8 5 5 0 0 0 2.4.6h.8a2 2 0 0 0 1.2-.4 3 3 0 0 0 .6-1c.1-.2.1-.4 0-.5l-.2-.2Z"/></svg>
+                    Заказать
+                </a>
+                <button id="menuBtn" class="md:hidden w-10 h-10 grid place-items-center rounded-xl bg-white/10">
+                    <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+                </button>
+            </div>
+        </div>
+        <div id="mobileMenu" class="md:hidden hidden border-t border-white/10 bg-black/95 glass">
+            <div class="px-4 py-3 flex flex-col gap-3 text-[15px] font-semibold">
+                <a href="#about" class="py-2">О нас</a>
+                <a href="#menu" class="py-2">Меню</a>
+                <a href="#promo" class="py-2">Акции</a>
+                <a href="#contacts" class="py-2">Контакты</a>
+                <a href="https://instagram.com/maxdos_fastfood" target="_blank" class="py-2 text-[#FFD400]">@maxdos_fastfood</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="relative overflow-hidden">
+        <div class="absolute inset-0">
+            <div class="absolute -top-40 -right-40 w-[500px] h-[500px] bg-[#FF6B00]/30 rounded-full blur-[120px]"></div>
+            <div class="absolute -bottom-40 -left-40 w-[500px] h-[500px] bg-[#FFD400]/20 rounded-full blur-[120px]"></div>
+        </div>
+        <div class="relative max-w-7xl mx-auto px-4 pt-14 pb-16 md:pt-24 md:pb-28">
+            <div class="grid lg:grid-cols-2 gap-10 items-center">
+                <div data-reveal class="reveal">
+                    <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/5 border border-white/10 text-xs mb-5">
+                        <span class="w-2 h-2 rounded-full bg-green-500 animate-pulse"></span>
+                        📍 Бейбітшілік 47 • Ежедневно 10:00 – 00:00
+                    </div>
+                    <h1 class="font-display text-[68px] leading-[0.85] md:text-[110px] neon">MAXDOS</h1>
+                    <div class="mt-4 h-[36px] overflow-hidden">
+                        <p id="rotator" class="text-[22px] md:text-[28px] font-extrabold text-[#FFD400] transition-all duration-500">Самые вкусные донеры в городе</p>
+                    </div>
+                    <p class="mt-4 text-white/80 text-[17px] leading-relaxed max-w-xl">С нами всегда вкусно. Пицца, суши, бургеры и крылышки — всё в одном месте. Неон, мемы, танцы персонала и тот самый донер за 990₸. <span class="text-white font-semibold">Жаңа Таразда ашыламыз!</span></p>
+                    
+                    <div class="flex flex-wrap gap-3 mt-8">
+                        <a href="https://wa.me/77752511515?text=Сәлем!%20Заказ%20MAXDOS" target="_blank" class="h-14 px-7 rounded-full bg-[#FF6B00] text-black font-extrabold text-[16px] flex items-center gap-2 hover:translate-y-[-2px] hover:shadow-[0_10px_30px_-10px_#FF6B00] transition">
+                            Заказать в WhatsApp
+                        </a>
+                        <a href="#menu" class="h-14 px-7 rounded-full bg-white/10 hover:bg-white/15 border border-white/20 font-bold text-[16px] flex items-center gap-2 transition">
+                            Посмотреть меню
+                            <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+                        </a>
+                    </div>
+
+                    <div class="flex flex-wrap gap-4 mt-8 text-sm">
+                        <div class="flex items-center gap-2 px-3 py-2 rounded-xl bg-white/5 border border-white/10">
+                            <svg width="18" height="18" fill="none" stroke="#FFD400" stroke-width="2"><path d="M12 8v4l3 1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                            Готовим за 7-10 мин
+                        </div>
+                        <div class="flex items-center gap-2 px-3 py-2 rounded-xl bg-white/5 border border-white/10">
+                            <svg width="18" height="18" fill="none" stroke="#FFD400" stroke-width="2"><path d="M13 16V6a1 1 0 00-1-1H4a1 1 0 00-1 1v10a1 1 0 001 1h1m8-1a1 1 0 01-1 1H9m4-1V8a1 1 0 011-1h2.586a1 1 0 01.707.293l3.414 3.414a1 1 0 01.293.707V16a1 1 0 01-1 1h-1m-6-1a1 1 0 001 1h1M5 17a2 2 0 104 0m-4 0a2 2 0 114 0m6 0a2 2 0 104 0m-4 0a2 2 0 114 0"/></svg>
+                            Доставка и самовывоз
+                        </div>
+                    </div>
+                </div>
+
+                <div data-reveal class="reveal lg:justify-self-end">
+                    <div class="relative w-full max-w-[520px] mx-auto">
+                        <div class="absolute inset-0 bg-gradient-to-br from-[#FF6B00] to-[#FFD400] rounded-[40px] blur-2xl opacity-30"></div>
+                        <div class="relative aspect-[4/3] rounded-[32px] overflow-hidden border border-white/20 bg-[#111]">
+                            <img src="https://images.unsplash.com/photo-1626700051175-6818013e1d4f?q=80&w=1200&auto=format" alt="Донер MAXDOS" class="w-full h-full object-cover opacity-90">
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+                            <div class="absolute bottom-0 left-0 right-0 p-6">
+                                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-black/70 border border-[#FFD400]/50 text-xs font-bold text-[#FFD400] mb-3">ХИТ ПРОДАЖ</div>
+                                <div class="flex items-end justify-between">
+                                    <div>
+                                        <h3 class="text-2xl font-extrabold">Донер куриный</h3>
+                                        <p class="text-white/70 text-sm">Тот самый за 990₸</p>
+                                    </div>
+                                    <div class="price-badge text-black font-black text-xl px-4 py-2 rounded-2xl">990 ₸</div>
+                                </div>
+                            </div>
+                            <!-- neon sign mock -->
+                            <div class="absolute top-4 right-4 px-3 py-1.5 rounded-xl bg-black/80 border border-[#FF6B00]/50 text-[11px] font-bold tracking-widest text-[#FF6B00]">OPEN TILL 00:00</div>
+                        </div>
+
+                        <!-- floating cards -->
+                        <div class="absolute -left-6 -bottom-6 hidden md:block">
+                            <div class="px-4 py-3 rounded-2xl bg-white text-black font-bold shadow-xl rotate-[-6deg]">
+                                -20% за сторис 🔥
+                            </div>
+                        </div>
+                        <div class="absolute -right-4 top-10 hidden md:block">
+                            <div class="px-3 py-2 rounded-xl bg-[#FFD400] text-black text-xs font-extrabold shadow-xl rotate-[8deg]">
+                                ИГРОВАЯ ЗОНА 🎮
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="relative border-t border-white/5">
+        <div class="max-w-7xl mx-auto px-4 py-16 md:py-24">
+            <div class="grid md:grid-cols-5 gap-10 items-start">
+                <div class="md:col-span-3" data-reveal>
+                    <h2 class="text-[32px] md:text-[48px] leading-tight">Это не просто фастфуд.<br>Это <span class="text-[#FF6B00]">MAXDOS</span></h2>
+                    <p class="mt-5 text-[17px] leading-relaxed text-white/80 max-w-2xl">У нас горит неоновая вывеска, танцует персонал прямо на кухне, стоит автомат-клюшка в игровой зоне, а донер крутится не только на вертеле — но и в твоих мыслях в 23:59.</p>
+                    <p class="mt-3 text-[17px] leading-relaxed text-white/80 max-w-2xl">Мы не делаем «как у всех». Делаем вкусно, быстро и честно. Для студентов после пар, для ночных тусовок, для своих. <span class="text-white font-semibold">Дәмді тамақ, көңілді атмосфера!</span></p>
+                    <div class="mt-6 inline-flex flex-wrap gap-2 text-[13px] font-bold">
+                        <span class="px-3 py-1.5 rounded-full bg-white/10 border border-white/10">пицца</span>
+                        <span class="px-3 py-1.5 rounded-full bg-white/10 border border-white/10">донер</span>
+                        <span class="px-3 py-1.5 rounded-full bg-white/10 border border-white/10">бургер</span>
+                        <span class="px-3 py-1.5 rounded-full bg-white/10 border border-white/10">крылышки</span>
+                        <span class="px-3 py-1.5 rounded-full bg-white/10 border border-white/10">суши</span>
+                    </div>
+                <div class="md:col-span-2 grid grid-cols-1 gap-4" data-reveal>
+                    <div class="p-5 rounded-3xl bg-gradient-to-br from-white/10 to-white/[0.02] border border-white/10">
+                        <div class="text-3xl">💡</div>
+                        <h3 class="mt-2 font-extrabold text-lg">Неон и вайб</h3>
+                        <p class="text-white/70 text-sm mt-1">Яркий интерьер, фотозона, мемы на стенах. Приходи за контентом.</p>
+                    </div>
+                    <div class="p-5 rounded-3xl bg-gradient-to-br from-white/10 to-white/[0.02] border border-white/10">
+                        <div class="text-3xl">🕹️</div>
+                        <h3 class="mt-2 font-extrabold text-lg">Игровая зона</h3>
+                        <p class="text-white/70 text-sm mt-1">Автомат-клюшка, пока ждешь заказ. Проиграл — бери второй донер :)</p>
+                    </div>
+                    <div class="p-5 rounded-3xl bg-gradient-to-br from-white/10 to-white/[0.02] border border-white/10">
+                        <div class="text-3xl">🔥</div>
+                        <h3 class="mt-2 font-extrabold text-lg">Тот самый вкус</h3>
+                        <p class="text-white/70 text-sm mt-1">Сочные соусы, свежее мясо каждый день. С нами всегда вкусно.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MENU -->
+    <section id="menu" class="relative bg-[#0c0c0c] border-y border-white/5">
+        <div class="max-w-7xl mx-auto px-4 py-16 md:py-24">
+            <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-6 mb-8">
+                <div data-reveal>
+                    <h2 class="text-[32px] md:text-[48px]">Меню, от которого текут слюни 🤤</h2>
+                    <p class="text-white/70 mt-2">Цены честные, порции — тойып қаласың</p>
+                </div>
+                <a href="https://wa.me/77752511515?text=Меню%20MAXDOS" target="_blank" class="self-start md:self-auto inline-flex items-center gap-2 text-sm font-bold px-4 h-10 rounded-full bg-white/10 hover:bg-white/15 border border-white/20">Полное меню в WhatsApp</a>
+            </div>
+
+            <!-- Tabs -->
+            <div class="relative">
+                <div class="flex gap-2 overflow-x-auto hide-scrollbar -mx-4 px-4 pb-2">
+                    <button data-tab="doner" class="tab-btn whitespace-nowrap px-4 h-11 rounded-full bg-[#FF6B00] text-black font-extrabold text-sm">Донеры</button>
+                    <button data-tab="burger" class="tab-btn whitespace-nowrap px-4 h-11 rounded-full bg-white/10 hover:bg-white/15 font-bold text-sm">Бургеры</button>
+                    <button data-tab="pizza" class="tab-btn whitespace-nowrap px-4 h-11 rounded-full bg-white/10 hover:bg-white/15 font-bold text-sm">Пицца</button>
+                    <button data-tab="sushi" class="tab-btn whitespace-nowrap px-4 h-11 rounded-full bg-white/10 hover:bg-white/15 font-bold text-sm">Суши</button>
+                    <button data-tab="wings" class="tab-btn whitespace-nowrap px-4 h-11 rounded-full bg-white/10 hover:bg-white/15 font-bold text-sm">Крылышки</button>
+                    <button data-tab="snack" class="tab-btn whitespace-nowrap px-4 h-11 rounded-full bg-white/10 hover:bg-white/15 font-bold text-sm">Фри и закуски</button>
+                    <button data-tab="drink" class="tab-btn whitespace-nowrap px-4 h-11 rounded-full bg-white/10 hover:bg-white/15 font-bold text-sm">Напитки</button>
+                </div>
+            </div>
+
+            <!-- Menu Grid -->
+            <div class="mt-8">
+                <!-- DONER -->
+                <div data-panel="doner" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+                    <article class="menu-card group relative overflow-hidden rounded-[28px] bg-[#141414] border border-[#FFD400]/30">
+                        <div class="absolute top-3 left-3 z-10 px-2.5 py-1 rounded-full bg-[#FFD400] text-black text-[11px] font-black">ХИТ • 990₸</div>
+                        <div class="aspect-[4/3] overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1626700051175-6818013e1d4f?q=80&w=800&auto=format" class="w-full h-full object-cover transition duration-500" alt="Донер куриный">
+                        </div>
+                        <div class="p-5">
+                            <h3 class="font-extrabold text-xl">Донер куриный</h3>
+                            <p class="text-white/70 text-sm mt-1">Курица, свежие овощи, фирменный соус MAX. Самый сочный в городе.</p>
+                            <div class="flex items-center justify-between mt-4">
+                                <span class="text-2xl font-black text-[#FFD400]">990 ₸</span>
+                                <a href="https://wa.me/77752511515?text=Хочу%20Донер%20куриный%20990" target="_blank" class="px-4 h-10 grid place-items-center rounded-full bg-[#FF6B00] text-black font-bold text-sm">Заказать</a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="menu-card group relative overflow-hidden rounded-[28px] bg-[#141414] border border-white/10">
+                        <div class="aspect-[4/3] overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1593001872095-7d5b3868dd20?q=80&w=800&auto=format" class="w-full h-full object-cover transition duration-500" alt="Донер-шаурма">
+                        </div>
+                        <div class="p-5">
+                            <h3 class="font-extrabold text-xl">Донер-шаурма</h3>
+                            <p class="text-white/70 text-sm mt-1">Говядина, сыр, побольше соуса. Для реально голодных.</p>
+                            <div class="flex items-center justify-between mt-4">
+                                <span class="text-2xl font-black">1290 ₸</span>
+                                <a href="https://wa.me/77752511515?text=Хочу%20Донер-шаурму" target="_blank" class="px-4 h-10 grid place-items-center rounded-full bg-white/10 hover:bg-white/20 font-bold text-sm">Заказать</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- BURGER -->
+                <div data-panel="burger" class="hidden grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+                    <article class="menu-card group overflow-hidden rounded-[28px] bg-[#141414] border border-white/10">
+                        <div class="aspect-[4/3] overflow-hidden"><img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?q=80&w=800&auto=format" class="w-full h-full object-cover transition duration-500" alt="Бургер классический"></div>
+                        <div class="p-5"><h3 class="font-extrabold text-xl">Бургер классический</h3><p class="text-white/70 text-sm mt-1">Сочная котлета, чеддер, соус MAX. Самые сочные бургеры!</p><div class="flex items-center justify-between mt-4"><span class="text-2xl font-black">1190 ₸</span><a href="https://wa.me/77752511515?text=Бургер%20классический" target="_blank" class="px-4 h-10 grid place-items-center rounded-full bg-white/10 hover:bg-white/20 font-bold text-sm">Заказать</a></div></div>
+                    </article>
+                    <article class="menu-card group overflow-hidden rounded-[28px] bg-[#141414] border border-white/10">
+                        <div class="aspect-[4/3] overflow-hidden"><img src="https://images.unsplash.com/photo-1553979459-d2229ba7433b?q=80&w=800&auto=format" class="w-full h-full object-cover transition duration-500" alt="Бургер с кунжутом"></div>
+                        <div class="p-5"><h3 class="font-extrabold text-xl">Бургер с кунжутом</h3><p class="text-white/70 text-sm mt-1">Премиум булка, двойной сыр, карамелизованный лук.</p><div class="flex items-center justify-between mt-4"><span class="text-2xl font-black">1390 ₸</span><a href="https://wa.me/77752511515?text=Бургер%20с%20кунжутом" target="_blank" class="px-4 h-10 grid place-items-center rounded-full bg-white/10 hover:bg-white/20 font-bold text-sm">Заказать</a></div></div>
+                    </article>
+                </div>
+
+                <!-- PIZZA -->
+                <div data-panel="pizza" class="hidden grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+                    <article class="menu-card group overflow-hidden rounded-[28px] bg-[#141414] border border-white/10">
+                        <div class="aspect-[4/3] overflow-hidden"><img src="https://images.unsplash.com/photo-1604382354936-07c5d9983bd3?q=80&w=800&auto=format" class="w-full h-full object-cover transition duration-500" alt="Пицца Пепперони"></div>
+                        <div class="p-5"><h3 class="font-extrabold text-xl">Пицца Пепперони</h3><p class="text-white/70 text-sm mt-1">30 см, много пепперони, тянущийся сыр. Идеально под неон.</p><div class="flex items-center justify-between mt-4"><span class="text-2xl font-black">2490 ₸</span><a href="https://wa.me/77752511515?text=Пицца%20Пепперони" target="_blank" class="px-4 h-10 grid place-items-center rounded-full bg-white/10 hover:bg-white/20 font-bold text-sm">Заказать</a></div></div>
+                    </article>
+                </div>
+
+                <!-- SUSHI -->
+                <div data-panel="sushi" class="hidden grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+                    <article class="menu-card group overflow-hidden rounded-[28px] bg-[#141414] border border-white/10">
+                        <div class="aspect-[4/3] overflow-hidden"><img src="https://images.unsplash.com/photo-1579584425555-c3ce17fd4351?q=80&w=800&auto=format" class="w-full h-full object-cover transition duration-500" alt="Суши сет с лососем"></div>
+                        <div class="p-5"><h3 class="font-extrabold text-xl">Суши сет с лососем</h3><p class="text-white/70 text-sm mt-1">24 шт. Филадельфия, Калифорния, запеченные. Свежак каждый день.</p><div class="flex items-center justify-between mt-4"><span class="text-2xl font-black">3990 ₸</span><a href="https://wa.me/77752511515?text=Суши%20сет" target="_blank" class="px-4 h-10 grid place-items-center rounded-full bg-white/10 hover:bg-white/20 font-bold text-sm">Заказать</a></div></div>
+                    </article>
+                </div>
+
+                <!-- WINGS -->
+                <div data-panel="wings" class="hidden grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+                    <article class="menu-card group overflow-hidden rounded-[28px] bg-[#141414] border border-white/10">
+                        <div class="aspect-[4/3] overflow-hidden"><img src="https://images.unsplash.com/photo-1567620832903-9fc6debc209f?q=80&w=800&auto=format" class="w-full h-full object-cover transition duration-500" alt="Крылышки"></div>
+                        <div class="p-5"><h3 class="font-extrabold text-xl">Крылышки BBQ</h3><p class="text-white/70 text-sm mt-1">8 штук, копченые, соус BBQ. Хруст на максимум.</p><div class="flex items-center justify-between mt-4"><span class="text-2xl font-black">1890 ₸</span><a href="https://wa.me/77752511515?text=Крылышки%20BBQ" target="_blank" class="px-4 h-10 grid place-items-center rounded-full bg-white/10 hover:bg-white/20 font-bold text-sm">Заказать</a></div></div>
+                    </article>
+                </div>
+
+                <!-- SNACK -->
+                <div data-panel="snack" class="hidden grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+                    <article class="menu-card group overflow-hidden rounded-[28px] bg-[#141414] border border-white/10">
+                        <div class="aspect-[4/3] overflow-hidden"><img src="https://images.unsplash.com/photo-1573080499620-cf7d1f1fe6c9?q=80&w=800&auto=format" class="w-full h-full object-cover transition duration-500" alt="Фри"></div>
+                        <div class="p-5"><h3 class="font-extrabold text-xl">Фри</h3><p class="text-white/70 text-sm mt-1">Хрустящая картошка с солью. Идеально к донерy.</p><div class="flex items-center justify-between mt-4"><span class="text-2xl font-black">690 ₸</span><a href="https://wa.me/77752511515?text=Фри" target="_blank" class="px-4 h-10 grid place-items-center rounded-full bg-white/10 hover:bg-white/20 font-bold text-sm">Заказать</a></div></div>
+                    </article>
+                </div>
+
+                <!-- DRINK -->
+                <div data-panel="drink" class="hidden grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+                    <article class="menu-card group overflow-hidden rounded-[28px] bg-[#141414] border border-white/10">
+                        <div class="aspect-[4/3] overflow-hidden"><img src="https://images.unsplash.com/photo-1622483767028-3f66f32aef97?q=80&w=800&auto=format" class="w-full h-full object-cover transition duration-500" alt="Айран"></div>
+                        <div class="p-5"><h3 class="font-extrabold text-xl">Айран</h3><p class="text-white/70 text-sm mt-1">Холодный, соленый. Лучший друг донера.</p><div class="flex items-center justify-between mt-4"><span class="text-2xl font-black">450 ₸</span><a href="https://wa.me/77752511515?text=Айран" target="_blank" class="px-4 h-10 grid place-items-center rounded-full bg-white/10 hover:bg-white/20 font-bold text-sm">Заказать</a></div></div>
+                    </article>
+                    <article class="menu-card group overflow-hidden rounded-[28px] bg-[#141414] border border-white/10">
+                        <div class="aspect-[4/3] overflow-hidden"><img src="https://images.unsplash.com/photo-1553456558-aff63285bdd1?q=80&w=800&auto=format" class="w-full h-full object-cover transition duration-500" alt="Coca-Cola"></div>
+                        <div class="p-5"><h3 class="font-extrabold text-xl">Coca-Cola</h3><p class="text-white/70 text-sm mt-1">0.5 л, ледяная.</p><div class="flex items-center justify-between mt-4"><span class="text-2xl font-black">550 ₸</span><a href="https://wa.me/77752511515?text=Cola" target="_blank" class="px-4 h-10 grid place-items-center rounded-full bg-white/10 hover:bg-white/20 font-bold text-sm">Заказать</a></div></div>
+                    </article>
+                    <article class="menu-card group overflow-hidden rounded-[28px] bg-[#141414] border border-white/10">
+                        <div class="aspect-[4/3] overflow-hidden"><img src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?q=80&w=800&auto=format" class="w-full h-full object-cover transition duration-500" alt="Чай холодный с мятой"></div>
+                        <div class="p-5"><h3 class="font-extrabold text-xl">Чай холодный с мятой</h3><p class="text-white/70 text-sm mt-1">Наш фирменный. Освежает как надо.</p><div class="flex items-center justify-between mt-4"><span class="text-2xl font-black">650 ₸</span><a href="https://wa.me/77752511515?text=Холодный%20чай" target="_blank" class="px-4 h-10 grid place-items-center rounded-full bg-white/10 hover:bg-white/20 font-bold text-sm">Заказать</a></div></div>
+                    </article>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROMO -->
+    <section id="promo" class="relative">
+        <div class="max-w-7xl mx-auto px-4 py-16">
+            <div data-reveal class="reveal relative overflow-hidden rounded-[36px] border border-[#FF6B00]/30">
+                <div class="absolute inset-0 bg-gradient-to-br from-[#FF6B00] via-[#FF8A00] to-[#FFD400]"></div>
+                <div class="absolute inset-0 opacity-20" style="background-image: radial-gradient(black 1px, transparent 1px); background-size: 18px 18px;"></div>
+                <div class="relative grid md:grid-cols-5 gap-8 p-8 md:p-12 items-center">
+                    <div class="md:col-span-3">
+                        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-black/20 text-black font-bold text-xs mb-4">АКЦИЯ ДЛЯ СВОИХ</div>
+                        <h3 class="text-[34px] md:text-[48px] leading-[1.05] font-black text-black">-20% за отметку в Instagram</h3>
+                        <p class="mt-3 text-black/80 text-[17px] max-w-xl">Сними сторис с донерoм, бургeром или как танцует персонал, отметь <a href="https://instagram.com/maxdos_fastfood" target="_blank" class="underline font-bold">@maxdos_fastfood</a>, покажи кассиру — получи скидку 20%. Оңай ғой!</p>
+                        <div class="flex flex-wrap gap-3 mt-6">
+                            <a href="https://instagram.com/maxdos_fastfood" target="_blank" class="h-12 px-6 rounded-full bg-black text-white font-extrabold flex items-center gap-2 hover:translate-y-[-2px] transition">Открыть Instagram</a>
+                            <span class="h-12 px-4 rounded-full bg-black/10 text-black font-semibold grid place-items-center text-sm">Работает каждый день</span>
+                        </div>
+                    </div>
+                    <div class="md:col-span-2">
+                        <div class="grid grid-cols-3 gap-3 rotate-[-3deg]">
+                            <img class="aspect-[3/4] w-full object-cover rounded-2xl shadow-xl border-4 border-black/10" src="https://images.unsplash.com/photo-1534430480872-3498386e7856?q=80&w=400&auto=format" alt="insta1">
+                            <img class="aspect-[3/4] w-full object-cover rounded-2xl shadow-xl border-4 border-black/10 translate-y-4" src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?q=80&w=400&auto=format" alt="insta2">
+                            <img class="aspect-[3/4] w-full object-cover rounded-2xl shadow-xl border-4 border-black/10" src="https://images.unsplash.com/photo-1513104890138-7c749659a591?q=80&w=400&auto=format" alt="insta3">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="border-t border-white/5">
+        <div class="max-w-7xl mx-auto px-4 py-16">
+            <h2 class="text-[28px] md:text-[40px]" data-reveal>Жизнь внутри MAXDOS</h2>
+            <div class="grid grid-cols-2 md:grid-cols-3 gap-3 md:gap-5 mt-8">
+                <figure data-reveal class="reveal group relative aspect-[4/5] overflow-hidden rounded-[24px]">
+                    <img src="https://images.unsplash.com/photo-1593001872095-7d5b3868dd20?q=80&w=800&auto=format" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" alt="">
+                    <figcaption class="absolute bottom-0 inset-x-0 p-3 bg-gradient-to-t from-black/80 to-transparent font-bold">ASMR донер</figcaption>
+                </figure>
+                <figure data-reveal class="reveal group relative aspect-[4/5] overflow-hidden rounded-[24px]">
+                    <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?q=80&w=800&auto=format" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" alt="">
+                    <figcaption class="absolute bottom-0 inset-x-0 p-3 bg-gradient-to-t from-black/80 to-transparent font-bold">Танцы персонала</figcaption>
+                </figure>
+                <figure data-reveal class="reveal group relative aspect-[4/5] overflow-hidden rounded-[24px]">
+                    <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?q=80&w=800&auto=format" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" alt="">
+                    <figcaption class="absolute bottom-0 inset-x-0 p-3 bg-gradient-to-t from-black/80 to-transparent font-bold">Готовим с любовью</figcaption>
+                </figure>
+                <figure data-reveal class="reveal group relative aspect-[4/5] overflow-hidden rounded-[24px]">
+                    <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?q=80&w=800&auto=format" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" alt="">
+                    <figcaption class="absolute bottom-0 inset-x-0 p-3 bg-gradient-to-t from-black/80 to-transparent font-bold">Неоновая вывеска</figcaption>
+                </figure>
+                <figure data-reveal class="reveal group relative aspect-[4/5] overflow-hidden rounded-[24px]">
+                    <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?q=80&w=800&auto=format" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" alt="">
+                    <figcaption class="absolute bottom-0 inset-x-0 p-3 bg-gradient-to-t from-black/80 to-transparent font-bold">Игровая зона</figcaption>
+                </figure>
+                <figure data-reveal class="reveal group relative aspect-[4/5] overflow-hidden rounded-[24px]">
+                    <img src="https://images.unsplash.com/photo-1561758033-d89a9ad46330?q=80&w=800&auto=format" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" alt="">
+                    <figcaption class="absolute bottom-0 inset-x-0 p-3 bg-gradient-to-t from-black/80 to-transparent font-bold">Соусы текут</figcaption>
+                </figure>
+            </div>
+        </div>
+    </section>
+
+    <!-- HOW -->
+    <section class="bg-[#0c0c0c] border-y border-white/5">
+        <div class="max-w-7xl mx-auto px-4 py-16">
+            <h2 class="text-[28px] md:text-[40px]" data-reveal>Как заказать — 3 шага</h2>
+            <div class="grid md:grid-cols-3 gap-5 mt-8">
+                <div data-reveal class="reveal p-6 rounded-[28px] bg-[#141414] border border-white/10">
+                    <div class="w-10 h-10 rounded-2xl bg-[#FFD400] text-black font-black grid place-items-center text-lg">1</div>
+                    <h3 class="mt-4 font-extrabold text-xl">Выбери</h3>
+                    <p class="text-white/70 mt-1">Листай меню выше. Донер 990₸, бургер, пицца — слюни вытри, чилл.</p>
+                </div>
+                <div data-reveal class="reveal p-6 rounded-[28px] bg-[#141414] border border-white/10">
+                    <div class="w-10 h-10 rounded-2xl bg-[#FF6B00] text-black font-black grid place-items-center text-lg">2</div>
+                    <h3 class="mt-4 font-extrabold text-xl">Напиши</h3>
+                    <p class="text-white/70 mt-1">Пиши в WhatsApp или Direct. Отвечаем быстро, без «алло?»</p>
+                </div>
+                <div data-reveal class="reveal p-6 rounded-[28px] bg-[#141414] border border-white/10">
+                    <div class="w-10 h-10 rounded-2xl bg-white text-black font-black grid place-items-center text-lg">3</div>
+                    <h3 class="mt-4 font-extrabold text-xl">Забери</h3>
+                    <p class="text-white/70 mt-1">Бейбітшілік 47 или доставка. Горячее, быстро. Аш болсаң — MAXDOS!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACTS -->
+    <section id="contacts">
+        <div class="max-w-7xl mx-auto px-4 py-16 md:py-24">
+            <div class="grid lg:grid-cols-5 gap-10 items-start">
+                <div class="lg:col-span-2" data-reveal>
+                    <h2 class="text-[32px] md:text-[44px] leading-tight">Приходи на Бейбітшілік</h2>
+                    <p class="text-white/70 mt-3">Астана, ул. Бейбітшілік 47. Ежедневно 10:00 – 00:00. Скоро открытие в Таразе!</p>
+                    
+                    <div class="mt-8 space-y-4">
+                        <div class="flex items-start gap-3">
+                            <div class="w-10 h-10 rounded-xl bg-white/10 grid place-items-center shrink-0">
+                                <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-6-5.3-6-10a6 6 0 1112 0c0 4.7-6 10-6 10z"/><circle cx="12" cy="11" r="2"/></svg>
+                            </div>
+                            <div>
+                                <div class="font-bold">Адрес</div>
+                                <div class="text-white/70">Бейбітшілік 47, Астана</div>
+                            </div>
+                        <div class="flex items-start gap-3">
+                            <div class="w-10 h-10 rounded-xl bg-white/10 grid place-items-center shrink-0">
+                                <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+                            </div>
+                            <div>
+                                <div class="font-bold">Время работы</div>
+                                <div class="text-white/70">ежедневно 10:00 – 00:00</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flex flex-wrap gap-3 mt-8">
+                        <a href="https://instagram.com/maxdos_fastfood" target="_blank" class="h-12 px-5 rounded-full bg-gradient-to-r from-[#FF6B00] to-[#FFD400] text-black font-extrabold flex items-center gap-2">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M7 2h10a5 5 0 015 5v10a5 5 0 01-5 5H7a5 5 0 01-5-5V7a5 5 0 015-5zm5 5a5 5 0 100 10 5 5 0 000-10zm6.5-.75a1.25 1.25 0 11-2.5 0 1.25 1.25 0 012.5 0zM12 9a3 3 0 110 6 3 3 0 010-6z"/></svg>
+                            Instagram
+                        </a>
+                        <a href="https://wa.me/77752511515" target="_blank" class="h-12 px-5 rounded-full bg-white/10 hover:bg-white/15 border border-white/20 font-bold flex items-center gap-2">WhatsApp</a>
+                        <a href="https://2gis.kz/astana/search/Бейбітшілік%2047" target="_blank" class="h-12 px-5 rounded-full bg-white/10 hover:bg-white/15 border border-white/20 font-bold flex items-center gap-2">2GIS</a>
+                    </div>
+                </div>
+                <div class="lg:col-span-3" data-reveal>
+                    <div class="relative overflow-hidden rounded-[28px] border border-white/10 h-[380px] md:h-[460px] bg-[#111]">
+                        <iframe src="https://maps.google.com/maps?q=Бейбітшілік%2047%20Астана&t=&z=16&ie=UTF8&iwloc=&output=embed" class="w-full h-full border-0 grayscale contrast-125" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                        <div class="absolute left-4 bottom-4 px-4 py-3 rounded-2xl bg-black/80 glass border border-white/10">
+                            <div class="text-xs text-white/60">Мы здесь</div>
+                            <div class="font-extrabold">MAXDOS • Бейбітшілік 47</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="border-t border-white/10">
+        <div class="max-w-7xl mx-auto px-4 py-10">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+                <div class="flex items-center gap-3">
+                    <div class="w-9 h-9 rounded-xl bg-[#FF6B00] grid place-items-center font-display text-black">M</div>
+                    <div>
+                        <div class="font-display tracking-wider">MAXDOS FASTFOOD</div>
+                        <div class="text-xs text-white/50">С нами всегда вкусно • Астана • скоро Тараз</div>
+                    </div>
+                </div>
+                <div class="text-sm text-white/50">© 2024 MAXDOS. Дәмді болсын! Сделано с любовью к донерy.</div>
+                <div class="flex items-center gap-4 text-sm">
+                    <a href="#menu" class="hover:text-[#FFD400]">Меню</a>
+                    <a href="https://instagram.com/maxdos_fastfood" target="_blank" class="hover:text-[#FFD400]">@maxdos_fastfood</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Mobile Sticky CTA -->
+    <div class="fixed bottom-0 inset-x-0 z-40 md:hidden border-t border-white/10 bg-black/90 glass">
+        <div class="px-4 py-3 flex gap-2">
+            <a href="https://wa.me/77752511515?text=Заказ%20MAXDOS" target="_blank" class="flex-1 h-12 rounded-full bg-[#FF6B00] text-black font-extrabold grid place-items-center">Заказать</a>
+            <a href="tel:+77752511515" class="h-12 px-4 rounded-full bg-white/10 border border-white/20 grid place-items-center font-bold">Позвонить</a>
+        </div>
+    </div>
+
+    <script>
+        // Mobile menu
+        const menuBtn = document.getElementById('menuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+        menuBtn?.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+
+        // Rotating slogans
+        const slogans = ["Самые вкусные донеры в городе", "С нами всегда вкусно", "Самые сочные бургеры"];
+        let idx = 0;
+        const rotator = document.getElementById('rotator');
+        setInterval(() => {
+            idx = (idx + 1) % slogans.length;
+            rotator.style.opacity = '0';
+            rotator.style.transform = 'translateY(8px)';
+            setTimeout(() => {
+                rotator.textContent = slogans[idx];
+                rotator.style.opacity = '1';
+                rotator.style.transform = 'translateY(0)';
+            }, 200);
+        }, 2600);
+
+        // Tabs
+        const tabBtns = document.querySelectorAll('.tab-btn');
+        const panels = document.querySelectorAll('[data-panel]');
+        tabBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                const tab = btn.dataset.tab;
+                tabBtns.forEach(b => {
+                    b.classList.remove('bg-[#FF6B00]', 'text-black');
+                    b.classList.add('bg-white/10');
+                });
+                btn.classList.add('bg-[#FF6B00]', 'text-black');
+                btn.classList.remove('bg-white/10');
+                panels.forEach(p => p.classList.toggle('hidden', p.dataset.panel !== tab));
+            });
+        });
+
+        // Reveal on scroll
+        const io = new IntersectionObserver((entries) => {
+            entries.forEach(e => { if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+        }, { threshold: 0.12 });
+        document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+        // Close mobile menu on link click
+        mobileMenu?.querySelectorAll('a').forEach(a => a.addEventListener('click', () => mobileMenu.classList.add('hidden')));
+    </script>
+<script>(function(){document.addEventListener("click",function(e){var a=e.target.closest("[data-product-id]");if(!a)return;e.preventDefault();var pid=a.getAttribute("data-product-id");if(pid)parent.postMessage({type:"ecto-artifact-link-click",productId:pid},"*")})})();</script>
+<script>(function(){var loc=location.href.replace(/#.*$/,"");var ATTR_NAMES=["data-product-id","data-productid","data-product_id","product-id","productid","product_id","data-source-entity-id","source-entity-id","source_entity_id","data-product","data-metadata","data-meta"];var DATASET_KEYS=["productId","productid","product_id","sourceEntityId","sourceentityid","source_entity_id","product","metadata","meta"];function readProductId(value){if(typeof value!=="string"||value.length===0)return null;if(/^[0-9]{6,}$/.test(value))return value;var match=value.match(/(?:product(?:_|-)?id|source(?:_|-)?entity(?:_|-)?id)["'=:\s]+([0-9]{6,})/i);return match?match[1]:null}function extractProductId(start){for(var node=start;node&&node!==document.body;node=node.parentElement){for(var i=0;i<ATTR_NAMES.length;i++){var attrValue=node.getAttribute&&node.getAttribute(ATTR_NAMES[i]);var attrProductId=readProductId(attrValue);if(attrProductId)return attrProductId}var dataset=node.dataset||null;if(dataset){for(var j=0;j<DATASET_KEYS.length;j++){var dataValue=dataset[DATASET_KEYS[j]];var dataProductId=readProductId(dataValue);if(dataProductId)return dataProductId}}}return null}document.addEventListener("click",function(e){var target=e.target instanceof Element?e.target:null;if(!target)return;var a=target.closest?target.closest("a[href]"):null;if(!a||!a.href||!/^https?:\/\//.test(a.href))return;if(a.href.replace(/#.*$/,"")===loc)return;var productId=extractProductId(target)||extractProductId(a);if(!productId)return;e.preventDefault();parent.postMessage({type:"ecto-artifact-link-click",productId:productId},"*")},true)})();</script></body>
+</html>
